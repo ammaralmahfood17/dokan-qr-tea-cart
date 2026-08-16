@@ -1,0 +1,64 @@
+# Project TODO
+
+- [x] Define database schema for businesses, roles, tables and vehicle zones, QR tokens, menu catalog, orders, payments, cash shifts, cash movements, and immutable audit events.
+- [x] Verify the full database migration, key active-order indexes, and tenant relationship safeguards before closing schema work.
+- [x] Implement role-aware server procedures for owner, manager, and staff workflows.
+- [x] Verify and complete the public bilingual QR menu route, including menu modifiers and duplicate-submission protection.
+- [x] Verify and complete Arabic RTL and English LTR customer menu layouts, including modifiers, notes, order review, and duplicate-submission protection.
+- [x] Implement end-to-end customer modifiers, including menu exposure, accessible selection UI, server validation, millime pricing, and transactional order-item persistence.
+- [x] Verify modifier-aware QR ordering safeguards for duplicate selections, required and maximum group limits, pricing, and bilingual customer submission payloads through the shared validation contract.
+- [x] Re-verify Arabic and English customer ordering after modifier support, including responsive review, empty-cart, vehicle-detail, and submission-disabled states.
+- [x] Verify the complete vehicle-zone flow, including the required car or parking-spot identifier, in the customer interface.
+- [x] Verify and complete realtime staff updates, audio alerts, and all six order-status actions.
+- [x] Verify and complete manual POS entry for table, vehicle, and walk-in order modes.
+- [x] Build cash receipt, change-due, cancellation, cash-refund, and reason-log workflows with audit events.
+- [x] Build cashier shift opening, cash-in, expense, withdrawal, reconciliation, variance, and closing-report workflows.
+- [x] Verify and complete the owner/manager dashboard, including top-selling items and live operational data.
+- [x] Implement actual QR-image generation plus direct download and print-friendly output from table/zone management.
+- [x] Implement secure role-based access and owner/manager/staff navigation.
+- [x] Verify the premium responsive visual system in the running application across customer, staff, POS, and admin experiences.
+- [x] Write Vitest coverage for order state transitions, cash calculations, permissions, modifier validation and pricing, zone safeguards, QR/manual channel attribution, and shift reconciliation.
+- [x] Verify critical browser flows, responsive layouts, accessibility basics, and visual quality using preview screenshots for customer, vehicle, staff, POS, dashboard, QR, and management routes.
+- [x] Save a completed project checkpoint with all implemented TODO entries marked complete.
+- [x] Restore the local dependency installation after the temporary npm registry resolution failure.
+- [x] Restore the tsx development runner after the interrupted dependency reconstruction.
+- [x] Configure the live QR ordering, menu, cash, and reporting setup for @estikanh_bh only; active Estikanh configuration has 17 menu items and 2 active zones.
+- [x] Replace demo menu content with the verified @estikanh_bh / استكانـه catalog from https://www.dokanstore.xyz/astk-anh/menu/table-1.
+- [x] Enforce immutable table context for customer QR orders with server-side opaque-token resolution; do not trust editable table numbers in the URL.
+- [x] Verify that invalid or manually altered customer QR URLs are rejected and cannot switch the table context of an order.
+- [x] Seed and manage Estikanh table QR tokens through secure zone records rather than readable table numbers.
+- [x] Add Estikanh vehicle-zone QR ordering with required vehicle number and vehicle color fields before submission.
+- [x] Show the vehicle number and color prominently to staff handling vehicle orders.
+- [x] Let owners create, deactivate, and manage between 1 and 100 tables, with an opaque QR token generated per new table.
+- [x] Connect the verified manual POS interface to authenticated server-side order and cash persistence for table, vehicle, and walk-in customers.
+- [x] Include QR and manual POS orders together in sales, shift cash, product-performance, and audit reporting while exposing the originating order channel.
+- [x] Expose QR and manual origin within shift and audit reporting outputs, including QR creation, manual entry, payment, refund, shift channel totals, and status actions.
+- [x] Verify with automated coverage that QR and manual cash sales both contribute to shift reconciliation and reporting attribution.
+- [x] Require authenticated staff before opening a shift or recording a manual POS sale, and attribute each cash action to the signed-in user.
+- [x] Complete a project-wide audit for missing files, dependency integrity, type checks, tests, production build, runtime health, and known functional gaps. Source files, tests, type checks, and production build passed; dependency vulnerabilities and documented live-workflow gaps remain to be addressed.
+- [x] Remediate dependency vulnerabilities and rerun the production dependency audit. The final production audit reported no known vulnerabilities.
+- [x] Complete authenticated server-side persistence for manual POS orders, cash payments, and active cashier shifts.
+- [x] Complete owner-facing table, QR, menu, and role management against live business data.
+- [x] Add owner UI to create menu categories and new menu items against live Estikanh data.
+- [x] Add owner menu-image upload and persistence controls using the protected menu-image procedure.
+- [x] Add owner flow to link an existing user to Estikanh and assign their owner, manager, or staff role.
+- [x] Re-verify the complete owner management workflow, including menu creation and member linking success and error states.
+- [x] Complete live staff-order updates, status actions, vehicle delivery identification, and dashboard reporting.
+- [x] Add broader automated coverage for permissions, QR order submission safeguards, cash persistence rules, modifier selection, and reporting aggregation.
+- [x] Complete final end-to-end, accessibility, security, and deployment-readiness verification.
+- [x] Require table or vehicle zone selection before recording a non-walk-in POS cash sale.
+- [x] Validate every manual POS zone server-side for business ownership and matching table or vehicle fulfillment type.
+- [x] Add automated manual-POS safeguard coverage for walk-in, table, vehicle, inactive-zone, and invalid-zone cases, with transactional server persistence in the protected cash procedure.
+- [x] Replace externally hosted QR images with in-app QR rendering so owner QR previews, printing, and downloads remain reliable.
+- [x] Wait for QR print images to load before opening the print dialog and report print failures to the owner.
+- [x] Show a visible fallback error when local QR generation fails in QR table management.
+- [x] Add server-enforced idempotency for QR order submission to prevent duplicate orders on retries.
+- [x] Return the existing order when simultaneous QR retries race on the idempotency unique constraint.
+- [x] Verify QR idempotency handling for repeated and near-simultaneous client order IDs, including database unique-key race recovery.
+- [x] Make multi-step order and cash writes transactional to prevent partial accounting records.
+- [x] Strengthen role-scoped cancellation and cash-operation permissions with automated coverage.
+- [x] Generate owner QR URLs from the server-observed public proxy host rather than a browser-supplied origin.
+- [x] Validate non-cash manual-order zone and fulfillment combinations server-side using the same safeguards as manual cash sales.
+- [x] Correct customer cart empty-state handling so zero-quantity entries do not appear as active order contents.
+- [x] Add a high-visibility, accessible real-time visual alert and notification sound for newly arriving QR orders on the staff board.
+- [x] Package and provide the complete current project as a downloadable ZIP archive.

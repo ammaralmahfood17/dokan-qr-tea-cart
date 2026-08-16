@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1786602075967,
+      "tag": "0000_dizzy_toxin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1786746916698,
+      "tag": "0001_heavy_marvex",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1786806408252,
+      "tag": "0002_watery_black_bolt",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1786872142970,
+      "tag": "0003_add_menu_category_section",
+      "breakpoints": true
+    }
+  ]
+}

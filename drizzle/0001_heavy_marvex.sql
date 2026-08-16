@@ -1,0 +1,1 @@
+ALTER TABLE `orders` ADD `vehicleColor` varchar(40);

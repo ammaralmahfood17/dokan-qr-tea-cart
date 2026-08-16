@@ -1,0 +1,1 @@
+ALTER TABLE `menuCategories` ADD `section` enum('cold','hot','other') DEFAULT 'other' NOT NULL;
